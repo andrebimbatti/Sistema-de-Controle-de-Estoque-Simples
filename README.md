@@ -36,11 +36,11 @@ Um sistema simples de controle de mercadorias feito em **Python** utilizando **S
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
+git clone https://github.com/andrebimbatti/Sistema-de-Controle-de-Estoque-Simples.git
 ```
 2. Acesse a pasta:
 ```
-cd seu-repositorio
+cd Sistema-de-Controle-de-Estoque-Simples
 ```
 3. Execute o projeto:
 ```
@@ -90,7 +90,7 @@ Os dados são armazenados em um banco SQLite local (`estoque.db`), que é criado
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **Andre Bimbatti**
+Desenvolvido por **André Bimbatti**
 
 ---
 
